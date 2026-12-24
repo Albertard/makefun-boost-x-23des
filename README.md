@@ -8,7 +8,12 @@ Entry for the make.fun bounty [Boost make.fun's newest posts on X](https://make.
 on [make.fun](https://make.fun): quote posts from @Albertardira_, each
 answering a different recent post by [@makefunai](https://x.com/makefunai),
 each carrying make.fun, a tag of @makefunai, and one play code, with a like on
-every make.fun post answered. The quote addresses live in `POSTS.json`.
+every make.fun post answered. The quote addresses live in `POSTS.json`:
+
+- https://x.com/Albertardira_/status/2135892701388455939
+- https://x.com/Albertardira_/status/2135892978137018712
+- https://x.com/Albertardira_/status/2135893181577539999
+- https://x.com/Albertardira_/status/2135893378642681943
 
 ## Program
 
